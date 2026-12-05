@@ -14,8 +14,4 @@ services:
       - key: ADMIN_PASSWORD
         generateValue: true
       - key: DATABASE_PATH
-        value: /var/data/vtan.db
-    disk:
-      name: vtan-data
-      mountPath: /var/data
-      sizeGB: 1
+        value: /tmp/vtan.db
